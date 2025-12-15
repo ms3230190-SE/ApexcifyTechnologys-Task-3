@@ -1,0 +1,45 @@
+/* Reset */
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: 'Helvetica Neue', Arial, sans-serif; background:#121212; color:#f5f5f5; line-height:1.6; }
+
+/* Header */
+header { display:flex; justify-content:space-between; align-items:center; padding:20px 50px; background:#0a0a0a; color:#fff; position:sticky; top:0; z-index:1000; box-shadow:0 2px 10px rgba(0,0,0,0.5); }
+header .logo { font-size:1.8rem; font-weight:bold; color:#f39c12; }
+header nav ul { list-style:none; display:flex; gap:25px; }
+header nav ul li a { color:#fff; text-decoration:none; font-weight:500; transition:0.3s; }
+header nav ul li a:hover { color:#f39c12; }
+
+/* Hero Section */
+#hero { background:linear-gradient(135deg, #0a0a0a, #1c1c1c); padding:120px 20px; text-align:center; }
+#hero h1 { font-size:3rem; margin-bottom:20px; color:#f39c12; }
+#hero p { font-size:1.2rem; margin-bottom:30px; color:#ddd; }
+.btn { padding:12px 25px; background:#f39c12; color:#0a0a0a; border:none; border-radius:8px; cursor:pointer; text-decoration:none; font-weight:bold; transition:0.3s; }
+.btn:hover { background:#e67e22; color:#fff; }
+
+/* Sections */
+section { padding:80px 20px; max-width:1000px; margin:auto; text-align:center; }
+section h2 { font-size:2rem; margin-bottom:30px; color:#f39c12; }
+
+/* Skills */
+.skills-container { display:flex; flex-wrap:wrap; justify-content:center; gap:15px; }
+.skill { background:#1c1c1c; padding:15px 20px; border-radius:10px; box-shadow:0 5px 20px rgba(0,0,0,0.5); transition:all 0.3s; }
+.skill:hover { transform:translateY(-5px); box-shadow:0 8px 25px rgba(243,156,18,0.5); }
+
+/* Projects */
+.projects-container { display:flex; flex-wrap:wrap; justify-content:center; gap:20px; }
+.project-card { background:#1c1c1c; padding:20px; border-radius:12px; width:260px; box-shadow:0 5px 20px rgba(0,0,0,0.5); transition:all 0.3s; cursor:pointer; }
+.project-card:hover { transform:translateY(-8px); box-shadow:0 10px 30px rgba(243,156,18,0.6); }
+
+/* Contact */
+#contact a { color:#f39c12; text-decoration:none; }
+#contact a:hover { text-decoration:underline; }
+
+/* Footer */
+footer { background:#0a0a0a; color:#fff; text-align:center; padding:20px; }
+
+/* Animations */
+@keyframes fadeInDown { from { opacity:0; transform:translateY(-20px); } to { opacity:1; transform:translateY(0); } }
+@keyframes fadeInUp { from { opacity:0; transform:translateY(20px); } to { opacity:1; transform:translateY(0); } }
+
+/* Responsive */
+@media(max-width:768px) { .skills-container, .projects-container { flex-direction:column; align-items:center; } header { flex-direction:column; gap:15px; padding:20px; } #hero h1 { font-size:2rem; } #hero p { font-size:1rem; } }
